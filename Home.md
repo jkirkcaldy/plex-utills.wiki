@@ -8,5 +8,5 @@ Instructions for installing manually on Linux
 ## [Manual installation on Windows](https://github.com/jkirkcaldy/plex-utills/wiki/Manual-Install#installation-on-Windows)
 Instructions for manually installing on Windows
 
-##[Install with Docker](https://github.com/jkirkcaldy/plex-utills/wiki/Installing-the-container-with-Docker#docker-compose)
+## [Install with Docker](https://github.com/jkirkcaldy/plex-utills/wiki/Installing-the-container-with-Docker#docker-compose)
 Install on docker. 
