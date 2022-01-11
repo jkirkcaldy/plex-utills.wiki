@@ -29,6 +29,7 @@ For data, scroll down until you see Recently added and click on it to expand sho
 Inside the JSON Data box paste the following:
 ```
 {
+    "server":"Tautulli",
     "title":"{title}"
 }
 ```
