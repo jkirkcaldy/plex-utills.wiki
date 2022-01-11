@@ -48,3 +48,17 @@ Condition Logic:
 {1} and ({2} or {3})
 
 This will run the script only when a film is added to your films library AND is 4k OR HDR.
+****
+# Radarr Webhook
+It is now possible to use Radarr's webhooks to run the 4k poster and hide4k scripts when a movie has been imported. 
+
+To do this go to your Radarr server and click settings. Under Connect click the plus Icon and select webhook.
+Name should be Plex-utills
+Notification Triggers, select only On Import and On Upgrade
+
+For URL enter `http://<plex-utills ip>:<port>/webhook`
+leave method as post.
+
+Click save. 
+
+Now when a film is imported Radarr will trigger the scripts to be run automatically. Note that it will only run for that Film and not on the whole library.
