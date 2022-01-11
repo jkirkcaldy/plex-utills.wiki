@@ -2,7 +2,7 @@ BETA This is going under testing and may not work as intended
 
 ***
 
-# Setup
+# Tautulli Setup
 
 If you don't like waiting for the script to run through all your media, you can now use a webhook from Tautulli to run the script whenever a new Film is added to your library. 
 
